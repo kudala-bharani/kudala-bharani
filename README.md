@@ -2,7 +2,7 @@
 
 # Hi, I'm Bharani Kudala 👋
 
-### Software Engineer · Tennessee, USA
+### AI Product Engineer · Tennessee, USA
 
 I build full-stack web apps and native apps for iOS and macOS. I also contribute to open source.<br>From AI workflows to small automations, I’ll try anything that makes someone’s life easier.
 
