@@ -37,6 +37,8 @@ I build full-stack web apps and native apps for iOS and macOS. I also contribute
 - **[Dulwich](https://github.com/jelmer/dulwich/pull/2380)** — Added `--author` to `dulwich commit` with support for Unicode names.
 - **[Toolbelt](https://github.com/codercops/toolbelt/pull/179)** — Fixed the JSON tree viewer to preserve every digit in long IDs and decimals.
 
+🏆 **Hacktoberfest 2026 · Completionist++** — Built and submitted [four projects](https://dev.to/kudala-bharani) exploring open-source AI and open-weight models.
+
 ## Skills & Technologies
 
 - **Languages** — TypeScript, JavaScript, Python, Java, Objective-C, SQL
