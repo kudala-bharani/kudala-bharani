@@ -2,84 +2,46 @@
 
 # Hi, I'm Bharani Kudala 👋
 
-### Software Engineer · Full-Stack Developer · AI Systems Builder
+### Software Engineer · Tennessee, USA
 
-I build scalable web products, reliable APIs, and AI-powered systems that turn complex problems into useful experiences.
+I build full-stack web apps and native apps for iOS and macOS. I also contribute to open source.<br>From AI workflows to small automations, I’ll try anything that makes someone’s life easier.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-bharani--kudala.me-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white)](https://bharani-kudala.me/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-bharanikudala-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bharanikudala)
-[![Email](https://img.shields.io/badge/Email-Let's%20Connect-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Bharanikudala@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-6D53C8?style=for-the-badge)](https://bharani-kudala.me/) &nbsp; [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/bharanikudala/) &nbsp; [![Email](https://img.shields.io/badge/Email-C94545?style=for-the-badge)](mailto:Bharanikudala@gmail.com)
 
 </div>
-
----
 
 ## About Me
 
-- 🎓 Master's in Computer Science from **Northern Arizona University**, graduating with a **4.0 GPA**
-- 💼 Software Engineer at **Quality of Life**, building scalable CMS-driven experiences and automated workflows
-- 🧠 Focused on **full-stack engineering, RAG systems, semantic search, and AI automation**
-- 👨‍🏫 Experienced in technical mentoring, code reviews, debugging, and making complex concepts easier to understand
-- 📍 Based in Tennessee, USA, and open to impactful software engineering opportunities and collaborations
+💼 &nbsp; I’m an **AI Expert at Mercor**, previously at **Handshake AI**. I test how well models write and debug code.
 
-## Skills & Technologies
+🛠️ &nbsp; I volunteer as a software engineer at **Quality of Life**, building websites and automating intake forms.
 
-| Area | Skills |
-| --- | --- |
-| **Programming Languages** | JavaScript, TypeScript, Python, Java, C, SQL |
-| **Frontend** | React, Next.js, HTML5, CSS3, Tailwind CSS, Responsive Design, Component-Based Architecture |
-| **Backend & APIs** | Node.js, Express.js, RESTful APIs, API Design, JWT, OAuth 2.0, Middleware Architecture, Server-Side Rendering, Swagger/OpenAPI |
-| **Databases** | PostgreSQL, MySQL, Supabase, Prisma ORM, Relational Schema Design, Query Optimization, Indexing, Redis Caching |
-| **AI & Machine Learning** | RAG Systems, LLM APIs, Prompt Engineering, Vector Search, Semantic Embeddings, HuggingFace, OpenRouter |
-| **Cloud & Infrastructure** | Vercel, Railway, AWS, Linux, Environment Configuration |
-| **DevOps & CI/CD** | Git, GitHub, GitHub Actions, CI/CD Pipelines, Docker, Deployment Automation |
-| **Security** | Row-Level Security, OAuth 2.0, Secure Coding, Input Validation, Access Control |
-| **Tools & Automation** | Postman, n8n Workflows, AI Agents, Chrome Extensions, Figma, WordPress |
-| **Engineering Practices** | Agile/Scrum, TDD, Jest, Unit Testing, Code Reviews, Debugging, Performance Optimization, System Design |
+🎓 &nbsp; I taught coding labs at **Northern Arizona University** while earning my **M.S. in Computer Science** (4.0 GPA).
 
 ## Featured Projects
 
-### 🧠 [AI Second Brain](https://github.com/kudala-bharani/ai-second-brain)
+| Project | What I built |
+| --- | --- |
+| **[Notepad for Mac](https://github.com/kudala-bharani/notepad-for-mac)**<br>[Website](https://kudala-bharani.github.io/notepad/) | Take notes in tabs and pick up where you left off, even if you quit without saving.<br><sub>Objective-C · AppKit · SwiftUI · Sparkle</sub> |
+| **[AI Second Brain](https://github.com/kudala-bharani/ai-second-brain)**<br>[Live demo](https://ai-second-brain-beige.vercel.app/) | Ask questions about your notes and jump to the passages behind each answer.<br><sub>Next.js · TypeScript · Supabase · pgvector</sub> |
+| **[ClaimDesk](https://github.com/kudala-bharani/claimdesk-salesforce)**<br>[Live demo](https://kudala-bharani.github.io/claimdesk-salesforce/) | Review insurance claims without losing your draft when a teammate saves first.<br><sub>Salesforce · Apex · Lightning Web Components</sub> |
+| **[Word Hive Live](https://github.com/kudala-bharani/word-hive-live)**<br>[Play a round](https://word-hive-live.vercel.app/) | Race up to nine friends to build words from seven letters in two minutes.<br><sub>Next.js · Supabase Realtime</sub> |
+| **[Finance Flow](https://github.com/kudala-bharani/Finanace-Flow-Updated)**<br>[Live demo](https://finance-flow-frontend-o34t.onrender.com/) | Set budgets and compare spending across accounts and currencies.<br><sub>React · Node.js · Prisma · PostgreSQL</sub> |
 
-A production-ready RAG knowledge system for capturing notes and turning them into searchable, cited answers.
+## Open Source Contributions
 
-- Built semantic retrieval with **HuggingFace embeddings** and **Supabase pgvector**
-- Added grounded Q&A with **OpenRouter**, cited source notes, tags, search, and query history
-- Secured multi-user data with **Supabase Auth** and row-level security
-- **Tech:** Next.js 14, React, TypeScript, Supabase, PostgreSQL, pgvector, OpenRouter, HuggingFace, Tailwind CSS
-- **[View Live](https://ai-second-brain-beige.vercel.app/)**
+**[62 merged pull requests](https://github.com/search?q=is%3Apr+author%3Akudala-bharani+is%3Amerged+is%3Apublic+-user%3Akudala-bharani&type=pullrequests)** across **49 public repositories** maintained by others, as of December 2026.
 
-### 🐝 [Word Hive Live](https://github.com/kudala-bharani/word-hive-live)
+- **Search** — Fixed [mixed search histories on Mac](https://github.com/driceroland/Search/pull/1677) and added [one-letter autocomplete on iOS](https://github.com/driceroland/Search-iOS/pull/11).
+- **[Powertools for AWS Lambda](https://github.com/aws-powertools/powertools-lambda-python/pull/8618)** — Made errors name the missing DynamoDB parameter and its table.
+- **[Dulwich](https://github.com/jelmer/dulwich/pull/2380)** — Added `--author` to `dulwich commit` with support for Unicode names.
+- **[Toolbelt](https://github.com/codercops/toolbelt/pull/179)** — Fixed the JSON tree viewer to preserve every digit in long IDs and decimals.
 
-A multiplayer word puzzle experience designed for teams, remote meetings, and friendly competition.
+## Skills & Technologies
 
-- Supports shareable game rooms for up to 10 players, configurable timers, scoring, and leaderboards
-- Includes seven-letter puzzles, required center letters, word validation, and pangram bonuses
-- Delivers a clean, responsive interface across desktop and mobile devices
-- **Tech:** Next.js 14, React, JavaScript, Tailwind CSS
-- **[View Live](https://word-hive-live.vercel.app/)**
+- **Languages** — TypeScript, JavaScript, Python, Java, Objective-C, SQL
+- **Web & macOS** — React, Next.js, Node.js, Express, AppKit, SwiftUI
+- **Data & AI** — PostgreSQL, Supabase, Redis, vector search, retrieval-augmented generation
+- **Tools** — Git, GitHub Actions, Docker, AWS
 
-### 💰 [Finance Flow](https://github.com/kudala-bharani/Finanace-Flow-Updated)
-
-A full-stack personal finance application for managing income, expenses, budgets, savings, and multiple accounts.
-
-- Built dashboards and analytics for understanding financial activity
-- Added budget goals, multi-account support, and currency conversion
-- **Tech:** React, TypeScript, Node.js, Express.js, PostgreSQL, Prisma, Tailwind CSS
-- **[View Live](https://finance-flow-frontend-o34t.onrender.com/)**
-
----
-
-## Let's Connect
-
-I'm interested in software engineering opportunities, AI-powered products, and collaborations that create meaningful real-world impact.
-
-- 🌐 [Portfolio](https://bharani-kudala.me/)
-- 💼 [LinkedIn](https://linkedin.com/in/bharanikudala)
-- 📧 [Bharanikudala@gmail.com](mailto:Bharanikudala@gmail.com)
-
-<div align="center">
-
-### Building thoughtful products with full-stack engineering + AI 🚀
-
-</div>
+I’m open to software engineering roles and open-source collaborations. [Get in touch](mailto:Bharanikudala@gmail.com).
