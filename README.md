@@ -14,7 +14,7 @@ I build full-stack web apps and native apps for iOS and macOS. I also contribute
 
 💼 &nbsp; I’m an **AI Expert at Mercor**, previously at **Handshake AI**. I test how well models write and debug code.
 
-🛠️ &nbsp; I volunteer as a software engineer at **Quality of Life**, building websites and automating intake forms.
+🛠️ &nbsp; I work as an **AI Product Engineer at Wyoming Creative Solutions LLC**. I previously volunteered as a software engineer at **Quality of Life**, building websites and automating intake forms.
 
 🎓 &nbsp; I taught coding labs at **Northern Arizona University** while earning my **M.S. in Computer Science** (4.0 GPA).
 
