@@ -1,52 +1,67 @@
-<div align="center">
+[![Bharani Kudala, AI Product Engineer, cycling beside the sea. Visit my portfolio.](assets/meadow.jpg)](https://bharani-kudala.me/)
 
-# Hi, I'm Bharani Kudala 👋
+# Hey, I'm Bharani 👋
 
-### AI Product Engineer · Tennessee, USA
+I'm an **AI Product Engineer** based in Tennessee. I love building things that make life a little easier and a little more fun.
 
-I build full-stack web apps and native apps for iOS and macOS. I also contribute to open source.<br>From AI workflows to small automations, I’ll try anything that makes someone’s life easier.
+At **Wyoming Creative Solutions LLC**, I'm exploring local AI models and building prototypes. Previously, I worked at **Mercor** and **Handshake AI**, where I tested how well AI assistants write and debug code.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-6D53C8?style=for-the-badge)](https://bharani-kudala.me/) &nbsp; [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/bharanikudala/) &nbsp; [![Email](https://img.shields.io/badge/Email-C94545?style=for-the-badge)](mailto:Bharanikudala@gmail.com)
+Outside work, I build apps, make games to play with friends, and contribute to open source.
 
-</div>
+**[Portfolio](https://bharani-kudala.me/)** &nbsp; · &nbsp; [Résumé](https://raw.githubusercontent.com/kudala-bharani/kudala-bharani/main/Bharani-Kudala.pdf) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/bharanikudala/) &nbsp; · &nbsp; [Email](mailto:Bharanikudala@gmail.com)
 
-## About Me
+## Things I've built
 
-💼 &nbsp; I’m an **AI Expert at Mercor**, previously at **Handshake AI**. I test how well models write and debug code.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kudala-bharani.github.io/still-broken/#case-O16"><img src="assets/still-broken.jpg" width="100%" alt="A JSONata bug report and a Python test that fails before the fix and passes after it"></a>
+      <p><strong><a href="https://github.com/kudala-bharani/still-broken">Still Broken?</a></strong></p>
+      <p>Turn a bug report into a Python test with local AI. Run it before and after the fix to see what changed.</p>
+      <a href="https://kudala-bharani.github.io/still-broken/#case-O16">Replay a real bug</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://ai-second-brain-beige.vercel.app/"><img src="assets/ai-second-brain.jpg" width="100%" alt="An answer about onboarding with a citation to the original meeting notes"></a>
+      <p><strong><a href="https://github.com/kudala-bharani/ai-second-brain">AI Second Brain</a></strong></p>
+      <p>Ask a question like “What did we decide about onboarding?” and jump straight to the note behind the answer.</p>
+      <a href="https://ai-second-brain-beige.vercel.app/">Explore the notebook</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kudala-bharani.github.io/notepad/"><img src="assets/notepad-for-mac.jpg" width="100%" alt="Notepad for Mac with tabs and a restored late-night idea"></a>
+      <p><strong><a href="https://github.com/kudala-bharani/notepad-for-mac">Notepad for Mac</a></strong></p>
+      <p>Jot something down, quit without saving, and find your drafts in the same tabs when you come back.</p>
+      <a href="https://kudala-bharani.github.io/notepad/">Get Notepad</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kudala-bharani.github.io/playroom/"><img src="assets/playroom.jpg" width="100%" alt="Playroom’s illustrated game picker with chess, Ludo, word games, and more"></a>
+      <p><strong><a href="https://github.com/kudala-bharani/playroom">Playroom</a></strong></p>
+      <p>Send your friends one link, pick a game, and keep score together even when you switch games.</p>
+      <a href="https://kudala-bharani.github.io/playroom/">Pick a game</a>
+    </td>
+  </tr>
+</table>
 
-🛠️ &nbsp; I work as an **AI Product Engineer at Wyoming Creative Solutions LLC**. I previously volunteered as a software engineer at **Quality of Life**, building websites and automating intake forms.
+More projects &nbsp; · &nbsp; [Skyfold Express](https://github.com/kudala-bharani/skyfold-express) &nbsp; · &nbsp; [ClaimDesk](https://github.com/kudala-bharani/claimdesk-salesforce) &nbsp; · &nbsp; [Finance Flow](https://github.com/kudala-bharani/finance-flow) &nbsp; · &nbsp; [Word Hive Live](https://github.com/kudala-bharani/word-hive-live)
 
-🎓 &nbsp; I taught coding labs at **Northern Arizona University** while earning my **M.S. in Computer Science** (4.0 GPA).
-
-## Featured Projects
-
-| Project | What I built |
-| --- | --- |
-| **[Notepad for Mac](https://github.com/kudala-bharani/notepad-for-mac)**<br>[Website](https://kudala-bharani.github.io/notepad/) | Take notes in tabs and pick up where you left off, even if you quit without saving.<br><sub>Objective-C · AppKit · SwiftUI · Sparkle</sub> |
-| **[AI Second Brain](https://github.com/kudala-bharani/ai-second-brain)**<br>[Live demo](https://ai-second-brain-beige.vercel.app/) | Ask questions about your notes and jump to the passages behind each answer.<br><sub>Next.js · TypeScript · Supabase · pgvector</sub> |
-| **[ClaimDesk](https://github.com/kudala-bharani/claimdesk-salesforce)**<br>[Live demo](https://kudala-bharani.github.io/claimdesk-salesforce/) | Review insurance claims without losing your draft when a teammate saves first.<br><sub>Salesforce · Apex · Lightning Web Components</sub> |
-| **[Skyfold Express](https://github.com/kudala-bharani/skyfold-express)**<br>[Play](https://kudala-bharani.github.io/skyfold-express/play/) · [Watch demo](https://kudala-bharani.github.io/skyfold-express/) | Line up floating tracks in a 3D railway puzzle. Play with one key in the browser or steer with your head on desktop.<br><sub>Three.js · Node.js · Presage SmartSpectra</sub> |
-| **[Word Hive Live](https://github.com/kudala-bharani/word-hive-live)**<br>[Play a round](https://word-hive-live.vercel.app/) | Race up to nine friends to build words from seven letters in two minutes.<br><sub>Next.js · Supabase Realtime</sub> |
-| **[Finance Flow](https://github.com/kudala-bharani/Finanace-Flow-Updated)**<br>[Live demo](https://finance-flow-frontend-o34t.onrender.com/) | Set budgets and compare spending across accounts and currencies.<br><sub>React · Node.js · Prisma · PostgreSQL</sub> |
-
-## Open Source Contributions
+## Open source
 
 <!-- contributions:start -->
 **[69 merged pull requests](https://github.com/search?q=is%3Apr+author%3Akudala-bharani+is%3Amerged+is%3Apublic+-user%3Akudala-bharani&type=pullrequests)** across **52 public repositories** maintained by others, as of December 2026.
 <!-- contributions:end -->
 
-- **Search** — Fixed [mixed search histories on Mac](https://github.com/driceroland/Search/pull/1677) and added [one-letter autocomplete on iOS](https://github.com/driceroland/Search-iOS/pull/11).
-- **[Powertools for AWS Lambda](https://github.com/aws-powertools/powertools-lambda-python/pull/8618)** — Made errors name the missing DynamoDB parameter and its table.
-- **[Dulwich](https://github.com/jelmer/dulwich/pull/2380)** — Added `--author` to `dulwich commit` with support for Unicode names.
-- **[Toolbelt](https://github.com/codercops/toolbelt/pull/179)** — Fixed the JSON tree viewer to preserve every digit in long IDs and decimals.
+- **[Unstructured](https://github.com/Unstructured-IO/unstructured/pull/5092)** — Added an option to keep figures and tables separate when splitting documents into chunks.
+- **[Powertools for AWS Lambda](https://github.com/aws-powertools/powertools-lambda-python/pull/8618)** — Made DynamoDB errors identify the missing parameter and the table to check.
+- **Search** — Kept [search histories separate on Mac](https://github.com/driceroland/Search/pull/1677) and added [one-letter autocomplete on iOS](https://github.com/driceroland/Search-iOS/pull/11).
+- **[Dulwich](https://github.com/jelmer/dulwich/pull/2380)** — Added `--author` to `dulwich commit`, including support for names with Unicode characters.
 
-🏆 **Hacktoberfest 2026 · Completionist++** — Built and submitted [four projects](https://dev.to/kudala-bharani) exploring open-source AI and open-weight models.
+[See all merged contributions](https://github.com/kudala-bharani/kudala-bharani/blob/main/portfolio/contributions.md) · Updated daily
 
-## Skills & Technologies
+## Tools I use
 
-- **Languages** — TypeScript, JavaScript, Python, Java, Objective-C, SQL
-- **Web & macOS** — React, Next.js, Node.js, Express, AppKit, SwiftUI
-- **Data & AI** — PostgreSQL, Supabase, Redis, vector search, retrieval-augmented generation
-- **Tools** — Git, GitHub Actions, Docker, AWS
+**AI and data** &nbsp; Python, PostgreSQL, pgvector, Supabase, local language models<br>
+**Web and apps** &nbsp; TypeScript, React, Next.js, Node.js, Objective-C, AppKit, SwiftUI<br>
+**Development** &nbsp; Git, GitHub Actions, Docker, AWS
 
-I’m open to software engineering roles and open-source collaborations. [Get in touch](mailto:Bharanikudala@gmail.com).
+If you're hiring or want to build something together, [send me a note](mailto:Bharanikudala@gmail.com).
