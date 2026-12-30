@@ -1,0 +1,57 @@
+name: Refresh public contributions
+
+on:
+  schedule:
+    - cron: '23 9 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/contributions.yml
+      - .github/scripts/contributions*.mjs
+      - README.md
+      - Bharani-Kudala.pdf
+
+concurrency:
+  group: public-contributions
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pull-requests: read
+  issues: read
+
+jobs:
+  refresh:
+    if: github.repository == 'kudala-bharani/kudala-bharani' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Check the updater and résumé
+        run: |
+          node --test .github/scripts/contributions.test.mjs
+          node --input-type=module <<'JS'
+          import { readFileSync } from 'node:fs';
+          const pdf = readFileSync('Bharani-Kudala.pdf');
+          if (pdf.toString('ascii', 0, 5) !== '%PDF-' || !pdf.subarray(-2048).includes('%%EOF')) {
+            throw new Error('Upload a complete PDF named Bharani-Kudala.pdf at the repository root.');
+          }
+          JS
+      - name: Read merged PRs from public repositories
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node .github/scripts/contributions.mjs
+      - name: Publish only changed summaries and data
+        run: |
+          git add -- README.md portfolio/contributions.json portfolio/contributions.md
+          if git diff --cached --quiet; then
+            echo 'The profile is current.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh public contributions for the profile and portfolio'
+          git push origin HEAD:main
