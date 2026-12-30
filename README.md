@@ -32,7 +32,7 @@ I build full-stack web apps and native apps for iOS and macOS. I also contribute
 ## Open Source Contributions
 
 <!-- contributions:start -->
-**[62 merged pull requests](https://github.com/search?q=is%3Apr+author%3Akudala-bharani+is%3Amerged+is%3Apublic+-user%3Akudala-bharani&type=pullrequests)** across **49 public repositories** maintained by others, as of December 2026.
+**[69 merged pull requests](https://github.com/search?q=is%3Apr+author%3Akudala-bharani+is%3Amerged+is%3Apublic+-user%3Akudala-bharani&type=pullrequests)** across **52 public repositories** maintained by others, as of December 2026.
 <!-- contributions:end -->
 
 - **Search** — Fixed [mixed search histories on Mac](https://github.com/driceroland/Search/pull/1677) and added [one-letter autocomplete on iOS](https://github.com/driceroland/Search-iOS/pull/11).

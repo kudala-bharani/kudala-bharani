@@ -1,0 +1,75 @@
+# Bharani Kudala — Open source
+
+**[69 merged pull requests](https://github.com/search?q=is%3Apr+author%3Akudala-bharani+is%3Amerged+is%3Apublic+-user%3Akudala-bharani&type=pullrequests)** across **52 public repositories** maintained by others, as of December 2026.
+
+Latest merges first. Dates are in UTC.
+
+- 2026-12-29 · [Unstructured-IO/unstructured #5111](https://github.com/Unstructured-IO/unstructured/pull/5111) · fix(chunking): preserve textless images beside tables when skipping element types
+- 2026-12-29 · [Unstructured-IO/unstructured #5092](https://github.com/Unstructured-IO/unstructured/pull/5092) · feat(chunking): keep selected element types separate when chunking by title
+- 2026-12-29 · [Unstructured-IO/unstructured #5093](https://github.com/Unstructured-IO/unstructured/pull/5093) · feat(html): optionally skip struck-through text during partitioning
+- 2026-12-29 · [Unstructured-IO/unstructured #5094](https://github.com/Unstructured-IO/unstructured/pull/5094) · fix: identify the cleaner that returns a non-string in Text.apply()
+- 2026-12-26 · [htmlhint/HTMLHint #1996](https://github.com/htmlhint/HTMLHint/pull/1996) · feat(rule): flag unknown named character references with entity-invalid
+- 2026-12-26 · [htmlhint/HTMLHint #1973](https://github.com/htmlhint/HTMLHint/pull/1973) · feat(rule): report unterminated character references
+- 2026-12-25 · [ostapondo/Plonk #210](https://github.com/ostapondo/Plonk/pull/210) · fix: snap only the changed axis when editing zones by keyboard
+- 2026-11-30 · [driceroland/Search-iOS #11](https://github.com/driceroland/Search-iOS/pull/11) · Complete the top history site from one letter
+- 2026-11-27 · [driceroland/Search #1676](https://github.com/driceroland/Search/pull/1676) · Keep the reload shortcut when a page handles it
+- 2026-11-27 · [driceroland/Search #1677](https://github.com/driceroland/Search/pull/1677) · Keep site-search history separate by port
+- 2026-11-26 · [driceroland/Search #1626](https://github.com/driceroland/Search/pull/1626) · Keep the bookmarks bar on blank tabs with the sidebar folded
+- 2026-11-26 · [driceroland/Search #1624](https://github.com/driceroland/Search/pull/1624) · Keep the active tab when putting away background pins
+- 2026-11-25 · [driceroland/Search #1608](https://github.com/driceroland/Search/pull/1608) · Honor the top suggestion in the global address field
+- 2026-11-07 · [flexmock/flexmock #197](https://github.com/flexmock/flexmock/pull/197) · Fix argument names for instance methods mocked on classes
+- 2026-10-29 · [aws-powertools/powertools-lambda-python #8618](https://github.com/aws-powertools/powertools-lambda-python/pull/8618) · fix(parameters): clarify errors for missing DynamoDB and AppConfig data
+- 2026-10-23 · [getsentry/skrooge #46](https://github.com/getsentry/skrooge/pull/46) · test: cover English and JSON rendering
+- 2026-10-21 · [tqdm/shtab #260](https://github.com/tqdm/shtab/pull/260) · bash: restore native variable completion fallback
+- 2026-10-21 · [codercops/toolbelt #209](https://github.com/codercops/toolbelt/pull/209) · fix: keep JSON Find focus and highlight full matches
+- 2026-10-17 · [andrewyng/openworker #225](https://github.com/andrewyng/openworker/pull/225) · Fix URL-encoded Unicode artifact links
+- 2026-10-15 · [codercops/toolbelt #179](https://github.com/codercops/toolbelt/pull/179) · fix: preserve exact numbers in JSON tree view
+- 2026-10-15 · [codercops/toolbelt #174](https://github.com/codercops/toolbelt/pull/174) · fix: make Base64 drop zones keyboard accessible
+- 2026-10-14 · [GustavoBaranda/chatflow-agent #40](https://github.com/GustavoBaranda/chatflow-agent/pull/40) · fix: recognize container annotations in tool schemas
+- 2026-10-13 · [codercops/toolbelt #150](https://github.com/codercops/toolbelt/pull/150) · fix: reject invalid UTF-8 in Base64 text decoding
+- 2026-10-11 · [pablocaeg/sloptotal #106](https://github.com/pablocaeg/sloptotal/pull/106) · test: cover feedback report AUC edge cases
+- 2026-10-10 · [kislyuk/yq #216](https://github.com/kislyuk/yq/pull/216) · docs: fix YAML styles specification link
+- 2026-10-10 · [repowise-dev/repowise #3203](https://github.com/repowise-dev/repowise/pull/3203) · test(security): compare masking runtime growth
+- 2026-10-06 · [MMALI3287/vibewatt #52](https://github.com/MMALI3287/vibewatt/pull/52) · fix: honor FORCE&#95;COLOR for piped terminal output
+- 2026-10-05 · [jsonpath-ng/jsonpath-ng #259](https://github.com/jsonpath-ng/jsonpath-ng/pull/259) · Ignore non-mapping inputs when updating named fields
+- 2026-10-04 · [dgilland/pydash #278](https://github.com/dgilland/pydash/pull/278) · Fix sample&#95;size returning an item for a zero count
+- 2026-10-02 · [PyCalendar/icalendar #1836](https://github.com/PyCalendar/icalendar/pull/1836) · Preserve typing annotations at runtime
+- 2026-10-01 · [The-PR-Agent/pr-agent #3796](https://github.com/The-PR-Agent/pr-agent/pull/3796) · fix(bitbucket): encode filenames in line links
+- 2026-10-01 · [codercops/toolbelt #107](https://github.com/codercops/toolbelt/pull/107) · chore: test JSONPath queries and schema validation
+- 2026-10-01 · [codercops/toolbelt #102](https://github.com/codercops/toolbelt/pull/102) · chore: add hash and encoding test vectors
+- 2026-09-27 · [selimfirat/pysad #135](https://github.com/selimfirat/pysad/pull/135) · Validate window sizes before initializing windowed components
+- 2026-09-27 · [Suor/funcy #181](https://github.com/Suor/funcy/pull/181) · docs: add examples for extended function semantics
+- 2026-09-24 · [Rekin226/aquascope #451](https://github.com/Rekin226/aquascope/pull/451) · test: guard methodology and plot counts in docs
+- 2026-09-23 · [pyrite-wiki/pyrite #317](https://github.com/pyrite-wiki/pyrite/pull/317) · feat: filter task lists by exact priority
+- 2026-09-21 · [willdady/platypus #949](https://github.com/willdady/platypus/pull/949) · chore(frontend): remove unused dependencies and toolbar
+- 2026-09-20 · [PhillyBikeAction/bikeaction.org #315](https://github.com/PhillyBikeAction/bikeaction.org/pull/315) · Give organizers access to Mail Links
+- 2026-09-19 · [Ramzi-Abidi/filebouncer #66](https://github.com/Ramzi-Abidi/filebouncer/pull/66) · fix(input): bound path reads by the size limit
+- 2026-09-17 · [continuous-dems/fetchez #415](https://github.com/continuous-dems/fetchez/pull/415) · Fix download header isolation
+- 2026-09-16 · [stufro/chordly #78](https://github.com/stufro/chordly/pull/78) · fix: disable PDF export while loading
+- 2026-09-15 · [Strategic-Automation/violin #104](https://github.com/Strategic-Automation/violin/pull/104) · test(cli): guard dependency diagnostic list against drift
+- 2026-09-13 · [Strategic-Automation/violin #93](https://github.com/Strategic-Automation/violin/pull/93) · fix: explain missing CLI dependencies with recovery commands
+- 2026-09-12 · [oscarbol09/audiobard #97](https://github.com/oscarbol09/audiobard/pull/97) · fix(audio): escape chapter titles in FFmpeg metadata
+- 2026-09-11 · [Hebbian-Robotics/hflow #509](https://github.com/Hebbian-Robotics/hflow/pull/509) · refactor(ffmpeg): reuse contact sheet field guards
+- 2026-09-11 · [RailtownAI/railtracks #1540](https://github.com/RailtownAI/railtracks/pull/1540) · feat(cli): support installing all bundled skills
+- 2026-09-08 · [BrianPugh/cyclopts #942](https://github.com/BrianPugh/cyclopts/pull/942) · fix: reject NaN in numeric range validators
+- 2026-09-07 · [ritsth/job-autofill-extension #303](https://github.com/ritsth/job-autofill-extension/pull/303) · fix: preserve full AI error messages in content UI
+- 2026-09-07 · [xyz-tools/gcode-preview #456](https://github.com/xyz-tools/gcode-preview/pull/456) · feat: support G92.1 coordinate offset resets
+- 2026-09-07 · [haseebahmed248/GuardStep #43](https://github.com/haseebahmed248/GuardStep/pull/43) · fix(providers): cancel responses rejected by Content-Length
+- 2026-09-05 · [jelmer/dulwich #2380](https://github.com/jelmer/dulwich/pull/2380) · Add --author option to dulwich commit
+- 2026-09-04 · [bloomberg/causal-ts #49](https://github.com/bloomberg/causal-ts/pull/49) · fix(cli): honor ci-test-info test selection
+- 2026-09-03 · [phasespace-labs/palinode #181](https://github.com/phasespace-labs/palinode/pull/181) · fix(api): log skipped prompt files
+- 2026-09-02 · [sipyourdrink-ltd/bernstein #5171](https://github.com/sipyourdrink-ltd/bernstein/pull/5171) · fix(adapters): return reap receipts from manager and cache
+- 2026-08-13 · [ritsth/job-autofill-extension #209](https://github.com/ritsth/job-autofill-extension/pull/209) · fix(documents): warn when uploads contain no text
+- 2026-08-12 · [willdady/platypus #455](https://github.com/willdady/platypus/pull/455) · fix(backend): propagate tool set factory errors
+- 2026-08-09 · [SteelCrab/firecrab #71](https://github.com/SteelCrab/firecrab/pull/71) · fix(frontend): constrain shell checkbox list height
+- 2026-08-04 · [manytask/manytask #1019](https://github.com/manytask/manytask/pull/1019) · fix: align grade calculation with displayed percent
+- 2026-08-02 · [l3montree-dev/devguard-web #852](https://github.com/l3montree-dev/devguard-web/pull/852) · Add VEX sharing whitepaper link to recommendations
+- 2026-08-02 · [Blueturboguy07/freeharmony #1](https://github.com/Blueturboguy07/freeharmony/pull/1) · Fix CI pnpm setup version conflict
+- 2026-07-30 · [permissionlesstech/bitchat #1528](https://github.com/permissionlesstech/bitchat/pull/1528) · Fix built-in relay actor isolation
+- 2026-07-29 · [topiary/topiary #1304](https://github.com/topiary/topiary/pull/1304) · doc(book): Cross-link configuration pages
+- 2026-07-29 · [graphiti-api/graphiti #512](https://github.com/graphiti-api/graphiti/pull/512) · fix: improve InvalidEndpoint guidance
+- 2026-07-29 · [alpha-omega-security/scrutineer #768](https://github.com/alpha-omega-security/scrutineer/pull/768) · Share JSON decoding across API write handlers
+- 2026-07-28 · [jupyterlab/extension-template #152](https://github.com/jupyterlab/extension-template/pull/152) · Remove redundant &#96;setup.py&#96; from generated extensions
+- 2026-07-28 · [use-agent-os/agent-os #125](https://github.com/use-agent-os/agent-os/pull/125) · fix(webui): standardize Agent Setup labels
+- 2026-07-27 · [PyCalendar/icalendar #1601](https://github.com/PyCalendar/icalendar/pull/1601) · Add return type for Alarms.add&#95;component
+- 2026-07-20 · [Blueturboguy07/cue #9](https://github.com/Blueturboguy07/cue/pull/9) · feat: make Assist shortcut configurable
