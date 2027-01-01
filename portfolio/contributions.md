@@ -1,6 +1,6 @@
 # Bharani Kudala — Open source
 
-**[69 merged pull requests](https://github.com/search?q=is%3Apr+author%3Akudala-bharani+is%3Amerged+is%3Apublic+-user%3Akudala-bharani&type=pullrequests)** across **52 public repositories** maintained by others, as of December 2026.
+**[69 merged pull requests](https://github.com/search?q=is%3Apr+author%3Akudala-bharani+is%3Amerged+is%3Apublic+-user%3Akudala-bharani&type=pullrequests)** across **52 public repositories** maintained by others, as of January 2027.
 
 Latest merges first. Dates are in UTC.
 

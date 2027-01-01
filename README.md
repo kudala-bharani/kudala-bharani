@@ -48,7 +48,7 @@ More projects &nbsp; · &nbsp; [Skyfold Express](https://github.com/kudala-bhara
 ## Open source
 
 <!-- contributions:start -->
-**[69 merged pull requests](https://github.com/search?q=is%3Apr+author%3Akudala-bharani+is%3Amerged+is%3Apublic+-user%3Akudala-bharani&type=pullrequests)** across **52 public repositories** maintained by others, as of December 2026.
+**[69 merged pull requests](https://github.com/search?q=is%3Apr+author%3Akudala-bharani+is%3Amerged+is%3Apublic+-user%3Akudala-bharani&type=pullrequests)** across **52 public repositories** maintained by others, as of January 2027.
 <!-- contributions:end -->
 
 - **[Unstructured](https://github.com/Unstructured-IO/unstructured/pull/5092)** — Added an option to keep figures and tables separate when splitting documents into chunks.
